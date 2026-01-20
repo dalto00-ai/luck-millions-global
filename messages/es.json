@@ -1,0 +1,35 @@
+{
+    "HomePage": {
+        "title": "Predicctor de Lotería Global",
+        "subtitle": "Predicciones con IA"
+    },
+    "Navigation": {
+        "home": "Inicio",
+        "saved": "Guardados",
+        "settings": "Ajustes"
+    },
+    "Common": {
+        "loading": "Cargando...",
+        "generate": "Generar Predicción",
+        "search": "Buscar lotería o país...",
+        "no_results": "No se encontraron loterías.",
+        "all_lotteries": "Todas las Loterías",
+        "next_jackpot": "Próximo Premio",
+        "draw": "Sorteo"
+    },
+    "Wallet": {
+        "title": "Simulador de Historial",
+        "recent_simulations": "Simulaciones Recientes",
+        "win": "Ganó",
+        "loss": "Sin premio",
+        "hits": "aciertos"
+    },
+    "Strategies": {
+        "title": "Estrategia",
+        "random": "Sorpresa",
+        "hot": "Calientes",
+        "cold": "Frías",
+        "view_details": "Ver detalles"
+    }
+}
+}

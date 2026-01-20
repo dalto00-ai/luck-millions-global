@@ -1,0 +1,34 @@
+{
+    "HomePage": {
+        "title": "Lotto Vorhersage",
+        "subtitle": "KI-Vorhersagen"
+    },
+    "Navigation": {
+        "home": "Startseite",
+        "saved": "Gespeichert",
+        "settings": "Einstellungen"
+    },
+    "Common": {
+        "loading": "Laden...",
+        "generate": "Vorhersage Generieren",
+        "search": "Lotterie suchen...",
+        "no_results": "Keine Lotterien gefunden.",
+        "all_lotteries": "Alle Lotterien",
+        "next_jackpot": "Nächster Jackpot",
+        "draw": "Ziehung"
+    },
+    "Wallet": {
+        "title": "Verlaufssimulator",
+        "recent_simulations": "Letzte Simulationen",
+        "win": "Gewonnen",
+        "loss": "Kein Gewinn",
+        "hits": "treffer"
+    },
+    "Strategies": {
+        "title": "Strategie",
+        "random": "Zufällig",
+        "hot": "Heiß",
+        "cold": "Kalt",
+        "view_details": "Details anzeigen"
+    }
+}

@@ -1,0 +1,35 @@
+{
+  "HomePage": {
+    "title": "Global Lottery Predictor",
+    "subtitle": "AI Powered Predictions"
+  },
+  "Navigation": {
+    "home": "Home",
+    "saved": "Saved",
+    "settings": "Settings"
+  },
+  "Common": {
+    "loading": "Loading...",
+    "generate": "Generate Prediction",
+    "search": "Search lottery or country...",
+    "no_results": "No lotteries found.",
+    "all_lotteries": "All Lotteries",
+    "next_jackpot": "Next Jackpot",
+    "draw": "Draw"
+  },
+  "Wallet": {
+    "title": "History Simulator",
+    "recent_simulations": "Recent Simulations",
+    "win": "Won",
+    "loss": "No prize",
+    "hits": "hits"
+  },
+  "Strategies": {
+    "title": "Strategy",
+    "random": "Random",
+    "hot": "Hot",
+    "cold": "Cold",
+    "view_details": "View details"
+  }
+}
+}

@@ -1,0 +1,35 @@
+{
+    "HomePage": {
+        "title": "Palpites Loterias Global",
+        "subtitle": "Previsões via IA"
+    },
+    "Navigation": {
+        "home": "Início",
+        "saved": "Salvos",
+        "settings": "Config"
+    },
+    "Common": {
+        "loading": "Carregando...",
+        "generate": "Gerar Palpite",
+        "search": "Buscar loteria ou país...",
+        "no_results": "Nenhuma loteria encontrada.",
+        "all_lotteries": "Todas as Loterias",
+        "next_jackpot": "Próximo Prêmio",
+        "draw": "Sorteio"
+    },
+    "Wallet": {
+        "title": "Simulador de Histórico",
+        "recent_simulations": "Simulações Recentes",
+        "win": "Ganhou",
+        "loss": "Sem prêmio",
+        "hits": "acertos"
+    },
+    "Strategies": {
+        "title": "Estratégia",
+        "random": "Surpresinha",
+        "hot": "Quentes",
+        "cold": "Frias",
+        "view_details": "Ver detalhes"
+    }
+}
+}

@@ -1,0 +1,34 @@
+{
+    "HomePage": {
+        "title": "全球彩票预测",
+        "subtitle": "AI 智能预测"
+    },
+    "Navigation": {
+        "home": "首页",
+        "saved": "已保存",
+        "settings": "设置"
+    },
+    "Common": {
+        "loading": "加载中...",
+        "generate": "生成预测",
+        "search": "搜索彩票...",
+        "no_results": "未找到彩票。",
+        "all_lotteries": "所有彩票",
+        "next_jackpot": "下期奖池",
+        "draw": "开奖"
+    },
+    "Wallet": {
+        "title": "历史模拟器",
+        "recent_simulations": "最近模拟",
+        "win": "中奖",
+        "loss": "未中奖",
+        "hits": "中"
+    },
+    "Strategies": {
+        "title": "策略",
+        "random": "随机",
+        "hot": "热门",
+        "cold": "冷门",
+        "view_details": "详情"
+    }
+}

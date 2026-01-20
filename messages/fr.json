@@ -1,0 +1,34 @@
+{
+    "HomePage": {
+        "title": "Prédicteur de Loterie",
+        "subtitle": "Prédictions par IA"
+    },
+    "Navigation": {
+        "home": "Accueil",
+        "saved": "Sauvegardés",
+        "settings": "Paramètres"
+    },
+    "Common": {
+        "loading": "Chargement...",
+        "generate": "Générer Prédiction",
+        "search": "Rechercher une loterie...",
+        "no_results": "Aucune loterie trouvée.",
+        "all_lotteries": "Toutes les Loteries",
+        "next_jackpot": "Prochain Jackpot",
+        "draw": "Tirage"
+    },
+    "Wallet": {
+        "title": "Simulateur d'Historique",
+        "recent_simulations": "Simulations Récentes",
+        "win": "Gagné",
+        "loss": "Perdu",
+        "hits": "bons numéros"
+    },
+    "Strategies": {
+        "title": "Stratégie",
+        "random": "Aléatoire",
+        "hot": "Chauds",
+        "cold": "Froids",
+        "view_details": "Voir détails"
+    }
+}
